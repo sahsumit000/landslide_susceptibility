@@ -1,0 +1,31 @@
+{
+  "best_model": "Gradient Boosting",
+  "metrics": {
+    "Logistic Regression": {
+      "auc": 0.7894,
+      "accuracy": 0.6931,
+      "f1": 0.2602
+    },
+    "Random Forest": {
+      "auc": 0.7758,
+      "accuracy": 0.9213,
+      "f1": 0.1988
+    },
+    "Gradient Boosting": {
+      "auc": 0.8001,
+      "accuracy": 0.7208,
+      "f1": 0.2713
+    }
+  },
+  "importance": {
+    "slope": 0.1527,
+    "ndvi": 0.0727,
+    "rainfall": 0.0614,
+    "geology": 0.0144,
+    "dist_road": 0.0104,
+    "aspect": 0.0043,
+    "elevation": 0.0042,
+    "dist_river": 0.0022,
+    "curvature": 0.0004
+  }
+}
